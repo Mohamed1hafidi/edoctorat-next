@@ -1,0 +1,12 @@
+.textColor {
+  color: #003556 !important;
+}
+
+.bgColor {
+  background-color: #003556;
+  width: fit-content;
+  color: white;
+  text-align: start;
+  padding: 7px;
+  margin-right: 3px;
+}

@@ -1,0 +1,35 @@
+.root .div1 {
+  position: sticky;
+  top: 0;
+}
+.root .div2 {
+  position: relative;
+  top: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.root img {
+  filter: blur(6px);
+  -webkit-filter: blur(6px);
+  box-shadow: 50px;
+}
+.root :global(.btn) {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  transition: .5s;
+}
+
+.root :global(.btn-primary),
+.root :global(.btn-secondary) {
+  color: #FFFFFF;
+  box-shadow: inset 0 0 0 50px transparent;
+}
+
+.root :global(.btn-primary):hover {
+  box-shadow: inset 0 0 0 0 var(--primary);
+}
+
+.root :global(.btn-secondary):hover {
+  box-shadow: inset 0 0 0 0 var(--secondary);
+}

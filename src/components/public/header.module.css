@@ -1,0 +1,7 @@
+.root li {
+  font-size: 13px;
+}
+
+.root li:hover {
+  border: 1px dashed rgb(0, 119, 255);
+}
